@@ -30,7 +30,7 @@
         --red: #ff5252;
         --ink: #f4f6ff;
         --ink-2: #a7aed0;
-        --ink-3: #6d76a0;
+        --ink-3: #7c85b2;
         --radius-lg: 26px;
         --radius-md: 20px;
         --radius-sm: 12px;
@@ -176,6 +176,11 @@
       .sig { font-size: 15px; font-weight: 650; color: var(--ink); }
       .sig .dot { color: var(--green); }
       .fine { margin-top: 8px; font-size: 12px; line-height: 1.55; color: var(--ink-3); }
+      .fine a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
+      .vault-note { margin: 10px 4px 0; font-size: 12px; line-height: 1.55; color: var(--ink-3); text-align: center; }
+      .vault-note a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
+      .skip-link { position: absolute; left: 16px; top: -60px; z-index: 50; background: var(--panel-solid); color: var(--ink); padding: 10px 16px; border-radius: 10px; font-size: 14px; font-weight: 650; transition: top 0.2s ease; }
+      .skip-link:focus-visible { top: 12px; }
 
       @media (max-width: 420px) {
         .cta-row { flex-direction: column; }
@@ -190,11 +195,13 @@
         .card:active { transform: none; }
       }
     </style>
+    <noscript><style>.rise{opacity:1 !important;transform:none !important}</style></noscript>
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <div class="bg" aria-hidden="true"></div>
 
-    <main class="wrap">
+    <main class="wrap" id="content">
       <!-- ================= HERO ================= -->
       <header class="hero">
         <div class="avatar-ring rise" style="--d:0ms">
@@ -208,8 +215,8 @@
           <div class="hero-num"><span id="count">5,130</span><span class="unit">.</span></div>
           <p class="hero-cap">strategies backtested across five stocks and five years — <b>and doing nothing beat almost all of them.</b></p>
           <div class="chips">
-            <span class="chip"><em>21</em>&nbsp; beat buy-and-hold</span>
-            <span class="chip"><em>0.4%</em>&nbsp; of everything tested</span>
+            <span class="chip"><em>33</em>&nbsp; beat buy-and-hold</span>
+            <span class="chip"><em>0.6%</em>&nbsp; of everything tested</span>
             <span class="chip">SPY · QQQ · NVDA · AAPL · TSLA</span>
           </div>
         </div>
@@ -245,6 +252,8 @@
           </div>
         </a>
 
+        <p class="vault-note rise" style="--d:70ms">Free. One email a week. Unsubscribe anytime. See <a href="legal.html">Privacy &amp; Terms</a>.</p>
+
         <a class="card feat rise" style="--d:80ms" href="https://www.instagram.com/dotoncharts/" aria-label="Start the 7-Day Chart Challenge on Instagram">
           <div class="media">
             <img src="assets/challenge-day1.jpg" alt="Day 1 of the challenge: a neon green and a neon red candlestick, labelled wick and body" width="880" height="880" />
@@ -270,12 +279,12 @@
 
         <a class="card row rise" style="--d:140ms" href="https://www.instagram.com/reel/DenVcoWjk51/" aria-label="Watch Backtest Lab episode 1 on Instagram">
           <div class="media thumb">
-            <img src="assets/backtest-ep1.jpg" alt="Backtest Lab cover: 0.4% of 5,130 strategies beat buy-and-hold" width="720" height="1280" loading="lazy" />
+            <img src="assets/backtest-ep1.jpg" alt="Backtest Lab cover: 0.6% of 5,130 strategies beat buy-and-hold" width="720" height="1280" loading="lazy" />
           </div>
           <div class="txt">
             <span class="badge">Backtest Lab · Ep 1</span>
             <h2>5,130 Backtests. Doing Nothing Won.</h2>
-            <p>Moving averages, RSI, candlestick patterns — 5,130 variants tested, then re-tested on two years they'd never seen. Only 21 survived.</p>
+            <p>Moving averages, RSI, candlestick patterns — 5,130 variants tested, then re-tested on two years they'd never seen. Only 33 beat buy-and-hold.</p>
           </div>
           <span class="play" aria-hidden="true">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.6v12.8c0 .9 1 1.5 1.8 1L20 13a1.2 1.2 0 0 0 0-2L9.8 4.6C9 4.1 8 4.7 8 5.6Z"/></svg>
@@ -344,12 +353,12 @@
       <div class="stack" style="margin-top:14px">
         <a class="card row rise" style="--d:60ms" href="https://www.instagram.com/reel/DenVcoWjk51/" aria-label="Watch Backtest Lab episode 1 on Instagram">
           <div class="media thumb">
-            <img src="assets/backtest-ep1.jpg" alt="Backtest Lab cover: 0.4% of 5,130 strategies beat buy-and-hold" width="720" height="1280" loading="lazy" />
+            <img src="assets/backtest-ep1.jpg" alt="Backtest Lab cover: 0.6% of 5,130 strategies beat buy-and-hold" width="720" height="1280" loading="lazy" />
           </div>
           <div class="txt">
             <span class="badge">Backtest Lab · Ep 1</span>
             <h2>5,130 Backtests. Doing Nothing Won.</h2>
-            <p class="receipts">Receipts: 5,130 strategies tested · only 21 beat buy-and-hold · 0.4%</p>
+            <p class="receipts">Receipts: 5,130 strategies tested · only 33 beat buy-and-hold · 0.6%</p>
           </div>
           <span class="play" aria-hidden="true">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.6v12.8c0 .9 1 1.5 1.8 1L20 13a1.2 1.2 0 0 0 0-2L9.8 4.6C9 4.1 8 4.7 8 5.6Z"/></svg>
@@ -558,6 +567,7 @@
       <footer class="rise" style="--d:160ms">
         <div class="sig">Follow Doton Charts <span class="dot">—</span> we show our work.</div>
         <p class="fine">Education only — not financial advice. Backtests use historical data; past performance never guarantees future results.</p>
+        <p class="fine">Doton Charts · <a href="mailto:hello@dotoncharts.com">hello@dotoncharts.com</a> · <a href="legal.html">Privacy &amp; Terms</a></p>
       </footer>
     </main>
 
